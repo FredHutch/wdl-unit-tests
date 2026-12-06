@@ -1,6 +1,6 @@
 interactions:
 - request:
-    body: "--45f442347164bf7264521452e9fc395d\r\nContent-Disposition: form-data; name=\"workflowSource\";
+    body: "--a8f64234b84ab62d7b2a380a44f4aaf9\r\nContent-Disposition: form-data; name=\"workflowSource\";
       filename=\"mapTypeTest.wdl\"\r\nContent-Type: application/octet-stream\r\n\r\nversion
       1.0\n\nworkflow enhanced_map_test {\n    input {\n        # Original inputs\n
       \       Array[String] samples\n        Map[String, String] sample_metadata\n
@@ -44,7 +44,7 @@ interactions:
       'w') as f:\n            for sample, message in result.items():\n                f.write(f\"{sample}\\t{message}\\n\")\n
       \       CODE\n    >>>\n\n    output {\n        Map[String, String] output_map
       = read_map('output.txt')\n    }\n\n    runtime {\n        docker: \"python:3.8-slim\"\n
-      \   }\n}\r\n--45f442347164bf7264521452e9fc395d\r\nContent-Disposition: form-data;
+      \   }\n}\r\n--a8f64234b84ab62d7b2a380a44f4aaf9\r\nContent-Disposition: form-data;
       name=\"workflowInputs\"; filename=\"inputs.json\"\r\nContent-Type: application/json\r\n\r\n{\n
       \   \"enhanced_map_test.samples\": [\"sample1\", \"sample2\", \"sample3\"],\n
       \   \"enhanced_map_test.sample_metadata\": {\n        \"sample1\": \"normal\",\n
@@ -54,10 +54,10 @@ interactions:
       {\n            \"sample1\": \"normal\",\n            \"sample2\": \"tumor\"\n
       \       },\n        \"patient2\": {\n            \"sample3\": \"normal\",\n
       \           \"sample4\": \"tumor\"\n        }\n    },\n    \"enhanced_map_test.patient_ids\":
-      [\"patient1\", \"patient2\"]\n}\r\n--45f442347164bf7264521452e9fc395d\r\nContent-Disposition:
+      [\"patient1\", \"patient2\"]\n}\r\n--a8f64234b84ab62d7b2a380a44f4aaf9\r\nContent-Disposition:
       form-data; name=\"workflowOptions\"; filename=\"options.json\"\r\nContent-Type:
       application/json\r\n\r\n{\n    \"workflow_failure_mode\": \"ContinueWhilePossible\",\n
-      \   \"write_to_cache\": false,\n    \"read_from_cache\": false\n}\n\r\n--45f442347164bf7264521452e9fc395d--\r\n"
+      \   \"write_to_cache\": false,\n    \"read_from_cache\": false\n}\n\r\n--a8f64234b84ab62d7b2a380a44f4aaf9--\r\n"
     headers:
       accept:
       - '*/*'
@@ -68,16 +68,16 @@ interactions:
       content-length:
       - '4653'
       content-type:
-      - multipart/form-data; boundary=45f442347164bf7264521452e9fc395d
+      - multipart/form-data; boundary=a8f64234b84ab62d7b2a380a44f4aaf9
       host:
-      - gizmok5.fhcrc.org:34905
+      - gizmok30.fhcrc.org:37759
       user-agent:
       - python-httpx/0.29.0
     method: POST
-    uri: https://gizmok5.fhcrc.org:34905/api/workflows/v1
+    uri: https://gizmok30.fhcrc.org:37759/api/workflows/v1
   response:
     body:
-      string: '{"id":"3d59142a-f81f-480f-9d3c-0a5ffdd4e62e","status":"Submitted"}'
+      string: '{"id":"75a9d9fa-2646-4960-ba27-8488729508df","status":"Submitted"}'
     headers:
       connection:
       - keep-alive
@@ -86,7 +86,7 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 29 Nov 2026 03:30:57 GMT
+      - Sun, 06 Dec 2026 03:30:32 GMT
       server:
       - nginx/1.25.3
     status:
@@ -102,15 +102,15 @@ interactions:
       connection:
       - keep-alive
       host:
-      - gizmok5.fhcrc.org:34905
+      - gizmok30.fhcrc.org:37759
       user-agent:
       - python-httpx/0.29.0
     method: GET
-    uri: https://gizmok5.fhcrc.org:34905/api/workflows/v1/3d59142a-f81f-480f-9d3c-0a5ffdd4e62e/metadata?includeKey=status&includeKey=failures&includeKey=jobId
+    uri: https://gizmok30.fhcrc.org:37759/api/workflows/v1/75a9d9fa-2646-4960-ba27-8488729508df/metadata?includeKey=status&includeKey=failures&includeKey=jobId
   response:
     body:
       string: "{\n  \"status\": \"fail\",\n  \"message\": \"Unrecognized workflow
-        ID: 3d59142a-f81f-480f-9d3c-0a5ffdd4e62e\"\n}"
+        ID: 75a9d9fa-2646-4960-ba27-8488729508df\"\n}"
     headers:
       connection:
       - keep-alive
@@ -119,7 +119,7 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 29 Nov 2026 03:30:57 GMT
+      - Sun, 06 Dec 2026 03:30:32 GMT
       server:
       - nginx/1.25.3
       transfer-encoding:
@@ -137,14 +137,49 @@ interactions:
       connection:
       - keep-alive
       host:
-      - gizmok5.fhcrc.org:34905
+      - gizmok30.fhcrc.org:37759
       user-agent:
       - python-httpx/0.29.0
     method: GET
-    uri: https://gizmok5.fhcrc.org:34905/api/workflows/v1/3d59142a-f81f-480f-9d3c-0a5ffdd4e62e/metadata?includeKey=status&includeKey=failures&includeKey=jobId
+    uri: https://gizmok30.fhcrc.org:37759/api/workflows/v1/75a9d9fa-2646-4960-ba27-8488729508df/metadata?includeKey=status&includeKey=failures&includeKey=jobId
   response:
     body:
-      string: '{"status":"Submitted","calls":{},"id":"3d59142a-f81f-480f-9d3c-0a5ffdd4e62e"}'
+      string: "{\n  \"status\": \"fail\",\n  \"message\": \"Unrecognized workflow
+        ID: 75a9d9fa-2646-4960-ba27-8488729508df\"\n}"
+    headers:
+      connection:
+      - keep-alive
+      content-length:
+      - '101'
+      content-type:
+      - application/json
+      date:
+      - Sun, 06 Dec 2026 03:30:36 GMT
+      server:
+      - nginx/1.25.3
+      transfer-encoding:
+      - chunked
+    status:
+      code: 404
+      message: Not Found
+- request:
+    body: ''
+    headers:
+      accept:
+      - '*/*'
+      accept-encoding:
+      - gzip, deflate
+      connection:
+      - keep-alive
+      host:
+      - gizmok30.fhcrc.org:37759
+      user-agent:
+      - python-httpx/0.29.0
+    method: GET
+    uri: https://gizmok30.fhcrc.org:37759/api/workflows/v1/75a9d9fa-2646-4960-ba27-8488729508df/metadata?includeKey=status&includeKey=failures&includeKey=jobId
+  response:
+    body:
+      string: '{"status":"Submitted","calls":{},"id":"75a9d9fa-2646-4960-ba27-8488729508df"}'
     headers:
       connection:
       - keep-alive
@@ -153,7 +188,7 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 29 Nov 2026 03:31:01 GMT
+      - Sun, 06 Dec 2026 03:30:40 GMT
       server:
       - nginx/1.25.3
       transfer-encoding:
