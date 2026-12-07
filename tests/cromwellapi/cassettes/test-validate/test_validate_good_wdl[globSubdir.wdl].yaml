@@ -1,13 +1,13 @@
 interactions:
 - request:
-    body: "--ad73bf89792da77b1b3b0780700d9b9b\r\nContent-Disposition: form-data; name=\"workflowSource\";
+    body: "--668d9d22120db2dcf094a9ae36daec2d\r\nContent-Disposition: form-data; name=\"workflowSource\";
       filename=\"globSubdir.wdl\"\r\nContent-Type: application/octet-stream\r\n\r\nversion
       1.0\nworkflow globSubdir {\n    call create_nested_files\n    output {\n        Array[File]
       matched_files = flatten([create_nested_files.matched_files_top, create_nested_files.matched_files_nested])\n
       \   }\n}\n\ntask create_nested_files {\n    command <<<\n        mkdir -p subdir/nested\n
       \       echo \"Hello\" > subdir/nested/file1.txt\n        echo \"World\" > subdir/file2.txt\n
       \   >>>\n    output {\n        Array[File] matched_files_top = glob(\"subdir/*.txt\")\n
-      \       Array[File] matched_files_nested = glob(\"subdir/**/*.txt\")\n    }\n}\n\r\n--ad73bf89792da77b1b3b0780700d9b9b--\r\n"
+      \       Array[File] matched_files_nested = glob(\"subdir/**/*.txt\")\n    }\n}\n\r\n--668d9d22120db2dcf094a9ae36daec2d--\r\n"
     headers:
       accept:
       - '*/*'
@@ -18,13 +18,13 @@ interactions:
       content-length:
       - '730'
       content-type:
-      - multipart/form-data; boundary=ad73bf89792da77b1b3b0780700d9b9b
+      - multipart/form-data; boundary=668d9d22120db2dcf094a9ae36daec2d
       host:
-      - gizmok5.fhcrc.org:34905
+      - gizmok30.fhcrc.org:37759
       user-agent:
       - python-httpx/0.29.0
     method: POST
-    uri: https://gizmok5.fhcrc.org:34905/api/womtool/v1/describe
+    uri: https://gizmok30.fhcrc.org:37759/api/womtool/v1/describe
   response:
     body:
       string: '{"valid":true,"errors":[],"validWorkflow":true,"name":"globSubdir","inputs":[],"outputs":[{"name":"matched_files","valueType":{"typeName":"Array","arrayType":{"typeName":"File"},"nonEmpty":false},"typeDisplayName":"Array[File]"}],"images":[],"submittedDescriptorType":{"descriptorType":"WDL","descriptorTypeVersion":"1.0"},"importedDescriptorTypes":[],"meta":{},"parameterMeta":{},"isRunnableWorkflow":true}'
@@ -36,7 +36,7 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 29 Nov 2026 03:43:11 GMT
+      - Sun, 06 Dec 2026 03:43:24 GMT
       server:
       - nginx/1.25.3
     status:
