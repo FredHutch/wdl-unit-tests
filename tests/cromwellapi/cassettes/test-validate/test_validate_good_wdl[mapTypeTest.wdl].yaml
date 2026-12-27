@@ -1,6 +1,6 @@
 interactions:
 - request:
-    body: "--9109dc74823915e5a591de5c95c2937d\r\nContent-Disposition: form-data; name=\"workflowSource\";
+    body: "--26e83f981f4641b21db6cc1a15b609c7\r\nContent-Disposition: form-data; name=\"workflowSource\";
       filename=\"mapTypeTest.wdl\"\r\nContent-Type: application/octet-stream\r\n\r\nversion
       1.0\n\nworkflow enhanced_map_test {\n    input {\n        # Original inputs\n
       \       Array[String] samples\n        Map[String, String] sample_metadata\n
@@ -44,7 +44,7 @@ interactions:
       'w') as f:\n            for sample, message in result.items():\n                f.write(f\"{sample}\\t{message}\\n\")\n
       \       CODE\n    >>>\n\n    output {\n        Map[String, String] output_map
       = read_map('output.txt')\n    }\n\n    runtime {\n        docker: \"python:3.8-slim\"\n
-      \   }\n}\r\n--9109dc74823915e5a591de5c95c2937d--\r\n"
+      \   }\n}\r\n--26e83f981f4641b21db6cc1a15b609c7--\r\n"
     headers:
       accept:
       - '*/*'
@@ -55,13 +55,13 @@ interactions:
       content-length:
       - '3609'
       content-type:
-      - multipart/form-data; boundary=9109dc74823915e5a591de5c95c2937d
+      - multipart/form-data; boundary=26e83f981f4641b21db6cc1a15b609c7
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: POST
-    uri: https://gizmoj9.fhcrc.org:41669/api/womtool/v1/describe
+    uri: https://gizmoj2.fhcrc.org:37913/api/womtool/v1/describe
   response:
     body:
       string: '{"valid":true,"errors":[],"validWorkflow":true,"name":"enhanced_map_test","inputs":[{"name":"nested_map","valueType":{"typeName":"Map","mapType":{"keyType":{"typeName":"String"},"valueType":{"typeName":"Map","mapType":{"keyType":{"typeName":"String"},"valueType":{"typeName":"String"}}}}},"typeDisplayName":"Map[String,
@@ -80,9 +80,10 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:45:41 GMT
+      - Sun, 27 Dec 2026 03:42:23 GMT
       server:
       - nginx/1.25.3
+    http_version: HTTP/1.1
     status:
       code: 200
       message: OK

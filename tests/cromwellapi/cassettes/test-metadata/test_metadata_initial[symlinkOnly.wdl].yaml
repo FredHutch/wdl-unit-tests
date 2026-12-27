@@ -1,16 +1,16 @@
 interactions:
 - request:
-    body: "--28e30fb7f1b409f0a24bf82724d488ac\r\nContent-Disposition: form-data; name=\"workflowSource\";
+    body: "--d5f18dbf41bb238c1b470798b6c1bcc3\r\nContent-Disposition: form-data; name=\"workflowSource\";
       filename=\"symlinkOnly.wdl\"\r\nContent-Type: application/octet-stream\r\n\r\nversion
       1.0\n\nworkflow symlinkOnly {\n    call generate_diverse_outputs\n    \n    output
       {\n        File symlink_file = generate_diverse_outputs.symlink_output\n    }\n}\n\ntask
       generate_diverse_outputs {\n    command <<<\n        # Create a symlink\n        echo
       \"original\" > original.txt\n        ln -s original.txt link.txt\n    >>>\n\n
       \   output {\n        File symlink_output = \"link.txt\"\n    }\n\n    runtime
-      {\n        docker: \"ubuntu:noble-20241118.1\"\n    }\n}\n\r\n--28e30fb7f1b409f0a24bf82724d488ac\r\nContent-Disposition:
+      {\n        docker: \"ubuntu:noble-20241118.1\"\n    }\n}\n\r\n--d5f18dbf41bb238c1b470798b6c1bcc3\r\nContent-Disposition:
       form-data; name=\"workflowOptions\"; filename=\"options.json\"\r\nContent-Type:
       application/json\r\n\r\n{\n    \"workflow_failure_mode\": \"ContinueWhilePossible\",\n
-      \   \"write_to_cache\": false,\n    \"read_from_cache\": false\n}\n\r\n--28e30fb7f1b409f0a24bf82724d488ac--\r\n"
+      \   \"write_to_cache\": false,\n    \"read_from_cache\": false\n}\n\r\n--d5f18dbf41bb238c1b470798b6c1bcc3--\r\n"
     headers:
       accept:
       - '*/*'
@@ -21,16 +21,16 @@ interactions:
       content-length:
       - '919'
       content-type:
-      - multipart/form-data; boundary=28e30fb7f1b409f0a24bf82724d488ac
+      - multipart/form-data; boundary=d5f18dbf41bb238c1b470798b6c1bcc3
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: POST
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1
   response:
     body:
-      string: '{"id":"2237c242-b626-4878-8125-fa05fa49697e","status":"Submitted"}'
+      string: '{"id":"e60301db-8bf0-426f-b4b0-20f8663ffebb","status":"Submitted"}'
     headers:
       connection:
       - keep-alive
@@ -39,9 +39,10 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:19:16 GMT
+      - Sun, 27 Dec 2026 03:15:13 GMT
       server:
       - nginx/1.25.3
+    http_version: HTTP/1.1
     status:
       code: 201
       message: Created
@@ -55,15 +56,15 @@ interactions:
       connection:
       - keep-alive
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: GET
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1/2237c242-b626-4878-8125-fa05fa49697e/metadata?expandSubWorkflows=false&excludeKey=calls
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1/e60301db-8bf0-426f-b4b0-20f8663ffebb/metadata?expandSubWorkflows=false&excludeKey=calls
   response:
     body:
       string: "{\n  \"status\": \"fail\",\n  \"message\": \"Unrecognized workflow
-        ID: 2237c242-b626-4878-8125-fa05fa49697e\"\n}"
+        ID: e60301db-8bf0-426f-b4b0-20f8663ffebb\"\n}"
     headers:
       connection:
       - keep-alive
@@ -72,11 +73,12 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:19:16 GMT
+      - Sun, 27 Dec 2026 03:15:13 GMT
       server:
       - nginx/1.25.3
       transfer-encoding:
       - chunked
+    http_version: HTTP/1.1
     status:
       code: 404
       message: Not Found
@@ -90,11 +92,11 @@ interactions:
       connection:
       - keep-alive
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: GET
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1/2237c242-b626-4878-8125-fa05fa49697e/metadata?expandSubWorkflows=false&excludeKey=calls
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1/e60301db-8bf0-426f-b4b0-20f8663ffebb/metadata?expandSubWorkflows=false&excludeKey=calls
   response:
     body:
       string: '{"submittedFiles":{"workflow":"version 1.0\n\nworkflow symlinkOnly
@@ -105,7 +107,7 @@ interactions:
         {\n        File symlink_output = \"link.txt\"\n    }\n\n    runtime {\n        docker:
         \"ubuntu:noble-20241118.1\"\n    }\n}\n","root":"","options":"{\n  \"read_from_cache\":
         false,\n  \"workflow_failure_mode\": \"ContinueWhilePossible\",\n  \"write_to_cache\":
-        false\n}","inputs":"{}","workflowUrl":"","labels":"{}"},"calls":{},"outputs":{},"status":"Submitted","id":"2237c242-b626-4878-8125-fa05fa49697e","inputs":{},"labels":{"cromwell-workflow-id":"cromwell-2237c242-b626-4878-8125-fa05fa49697e"},"submission":"2026-12-13T03:19:16.166Z"}'
+        false\n}","inputs":"{}","workflowUrl":"","labels":"{}"},"calls":{},"outputs":{},"status":"Submitted","id":"e60301db-8bf0-426f-b4b0-20f8663ffebb","inputs":{},"labels":{"cromwell-workflow-id":"cromwell-e60301db-8bf0-426f-b4b0-20f8663ffebb"},"submission":"2026-12-27T03:15:13.617Z"}'
     headers:
       connection:
       - keep-alive
@@ -114,11 +116,12 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:19:20 GMT
+      - Sun, 27 Dec 2026 03:15:17 GMT
       server:
       - nginx/1.25.3
       transfer-encoding:
       - chunked
+    http_version: HTTP/1.1
     status:
       code: 200
       message: OK

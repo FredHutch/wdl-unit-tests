@@ -1,16 +1,16 @@
 interactions:
 - request:
-    body: "--f39480125e6d37d6ddc37a55324695af\r\nContent-Disposition: form-data; name=\"workflowSource\";
+    body: "--0242eb394d219d91c47c0d4ec21b7b35\r\nContent-Disposition: form-data; name=\"workflowSource\";
       filename=\"symlinkOnly.wdl\"\r\nContent-Type: application/octet-stream\r\n\r\nversion
       1.0\n\nworkflow symlinkOnly {\n    call generate_diverse_outputs\n    \n    output
       {\n        File symlink_file = generate_diverse_outputs.symlink_output\n    }\n}\n\ntask
       generate_diverse_outputs {\n    command <<<\n        # Create a symlink\n        echo
       \"original\" > original.txt\n        ln -s original.txt link.txt\n    >>>\n\n
       \   output {\n        File symlink_output = \"link.txt\"\n    }\n\n    runtime
-      {\n        docker: \"ubuntu:noble-20241118.1\"\n    }\n}\n\r\n--f39480125e6d37d6ddc37a55324695af\r\nContent-Disposition:
+      {\n        docker: \"ubuntu:noble-20241118.1\"\n    }\n}\n\r\n--0242eb394d219d91c47c0d4ec21b7b35\r\nContent-Disposition:
       form-data; name=\"workflowOptions\"; filename=\"options.json\"\r\nContent-Type:
       application/json\r\n\r\n{\n    \"workflow_failure_mode\": \"ContinueWhilePossible\",\n
-      \   \"write_to_cache\": false,\n    \"read_from_cache\": false\n}\n\r\n--f39480125e6d37d6ddc37a55324695af--\r\n"
+      \   \"write_to_cache\": false,\n    \"read_from_cache\": false\n}\n\r\n--0242eb394d219d91c47c0d4ec21b7b35--\r\n"
     headers:
       accept:
       - '*/*'
@@ -21,16 +21,16 @@ interactions:
       content-length:
       - '919'
       content-type:
-      - multipart/form-data; boundary=f39480125e6d37d6ddc37a55324695af
+      - multipart/form-data; boundary=0242eb394d219d91c47c0d4ec21b7b35
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: POST
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1
   response:
     body:
-      string: '{"id":"490e201c-d794-4355-87e0-d4d7742fbf1e","status":"Submitted"}'
+      string: '{"id":"45d1b67e-7f11-4bef-b740-cea8848ccdbb","status":"Submitted"}'
     headers:
       connection:
       - keep-alive
@@ -39,9 +39,10 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:32:14 GMT
+      - Sun, 27 Dec 2026 03:26:25 GMT
       server:
       - nginx/1.25.3
+    http_version: HTTP/1.1
     status:
       code: 201
       message: Created
@@ -55,15 +56,15 @@ interactions:
       connection:
       - keep-alive
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: GET
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1/490e201c-d794-4355-87e0-d4d7742fbf1e/outputs
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1/45d1b67e-7f11-4bef-b740-cea8848ccdbb/outputs
   response:
     body:
       string: "{\n  \"status\": \"fail\",\n  \"message\": \"Unrecognized workflow
-        ID: 490e201c-d794-4355-87e0-d4d7742fbf1e\"\n}"
+        ID: 45d1b67e-7f11-4bef-b740-cea8848ccdbb\"\n}"
     headers:
       connection:
       - keep-alive
@@ -72,9 +73,10 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:32:14 GMT
+      - Sun, 27 Dec 2026 03:26:25 GMT
       server:
       - nginx/1.25.3
+    http_version: HTTP/1.1
     status:
       code: 404
       message: Not Found
@@ -88,47 +90,14 @@ interactions:
       connection:
       - keep-alive
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: GET
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1/490e201c-d794-4355-87e0-d4d7742fbf1e/outputs
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1/45d1b67e-7f11-4bef-b740-cea8848ccdbb/outputs
   response:
     body:
-      string: "{\n  \"status\": \"fail\",\n  \"message\": \"Unrecognized workflow
-        ID: 490e201c-d794-4355-87e0-d4d7742fbf1e\"\n}"
-    headers:
-      connection:
-      - keep-alive
-      content-length:
-      - '101'
-      content-type:
-      - application/json
-      date:
-      - Sun, 13 Dec 2026 03:32:18 GMT
-      server:
-      - nginx/1.25.3
-    status:
-      code: 404
-      message: Not Found
-- request:
-    body: ''
-    headers:
-      accept:
-      - '*/*'
-      accept-encoding:
-      - gzip, deflate
-      connection:
-      - keep-alive
-      host:
-      - gizmoj9.fhcrc.org:41669
-      user-agent:
-      - python-httpx/0.29.0
-    method: GET
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1/490e201c-d794-4355-87e0-d4d7742fbf1e/outputs
-  response:
-    body:
-      string: '{"outputs":{},"id":"490e201c-d794-4355-87e0-d4d7742fbf1e"}'
+      string: '{"outputs":{},"id":"45d1b67e-7f11-4bef-b740-cea8848ccdbb"}'
     headers:
       connection:
       - keep-alive
@@ -137,9 +106,10 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:32:22 GMT
+      - Sun, 27 Dec 2026 03:26:29 GMT
       server:
       - nginx/1.25.3
+    http_version: HTTP/1.1
     status:
       code: 200
       message: OK

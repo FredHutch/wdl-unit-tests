@@ -1,6 +1,6 @@
 interactions:
 - request:
-    body: "--6217f876ec91894a62d65abe48e63c78\r\nContent-Disposition: form-data; name=\"workflowSource\";
+    body: "--45ecfdce92705995ff3581a6a603acf7\r\nContent-Disposition: form-data; name=\"workflowSource\";
       filename=\"jsonTaskOrderTest.wdl\"\r\nContent-Type: application/octet-stream\r\n\r\nversion
       1.0\n\nworkflow jsonTaskOrderTest {\n  input {\n    String input_json  # JSON
       string used as input for both tasks\n  }\n\n  call Task1 { input: input_json
@@ -15,7 +15,7 @@ interactions:
       \   echo \"Processing JSON in Task2: ~{input_json}\" > task2_output.txt\n    echo
       \"Task2 completed after Task1\" >> task2_output.txt\n    cat ~{previous_output}
       >> task2_output.txt\n  >>>\n  \n  output {\n    File output_file = \"task2_output.txt\"\n
-      \ }\n  \n  runtime {\n    cpu: 1\n    memory: \"2G\"\n  }\n}\n\r\n--6217f876ec91894a62d65abe48e63c78--\r\n"
+      \ }\n  \n  runtime {\n    cpu: 1\n    memory: \"2G\"\n  }\n}\n\r\n--45ecfdce92705995ff3581a6a603acf7--\r\n"
     headers:
       accept:
       - '*/*'
@@ -26,13 +26,13 @@ interactions:
       content-length:
       - '1247'
       content-type:
-      - multipart/form-data; boundary=6217f876ec91894a62d65abe48e63c78
+      - multipart/form-data; boundary=45ecfdce92705995ff3581a6a603acf7
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: POST
-    uri: https://gizmoj9.fhcrc.org:41669/api/womtool/v1/describe
+    uri: https://gizmoj2.fhcrc.org:37913/api/womtool/v1/describe
   response:
     body:
       string: '{"valid":true,"errors":[],"validWorkflow":true,"name":"jsonTaskOrderTest","inputs":[{"name":"input_json","valueType":{"typeName":"String"},"typeDisplayName":"String","optional":false,"default":null}],"outputs":[{"name":"task1_output","valueType":{"typeName":"File"},"typeDisplayName":"File"},{"name":"task2_output","valueType":{"typeName":"File"},"typeDisplayName":"File"}],"images":[],"submittedDescriptorType":{"descriptorType":"WDL","descriptorTypeVersion":"1.0"},"importedDescriptorTypes":[],"meta":{},"parameterMeta":{},"isRunnableWorkflow":true}'
@@ -44,9 +44,10 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:45:40 GMT
+      - Sun, 27 Dec 2026 03:42:22 GMT
       server:
       - nginx/1.25.3
+    http_version: HTTP/1.1
     status:
       code: 200
       message: OK

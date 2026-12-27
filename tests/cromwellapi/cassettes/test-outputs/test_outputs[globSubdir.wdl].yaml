@@ -1,16 +1,16 @@
 interactions:
 - request:
-    body: "--84bb939287e19a00bf2e1285c13e1739\r\nContent-Disposition: form-data; name=\"workflowSource\";
+    body: "--070cd2de11cfcd31ea907b75a095adbc\r\nContent-Disposition: form-data; name=\"workflowSource\";
       filename=\"globSubdir.wdl\"\r\nContent-Type: application/octet-stream\r\n\r\nversion
       1.0\nworkflow globSubdir {\n    call create_nested_files\n    output {\n        Array[File]
       matched_files = flatten([create_nested_files.matched_files_top, create_nested_files.matched_files_nested])\n
       \   }\n}\n\ntask create_nested_files {\n    command <<<\n        mkdir -p subdir/nested\n
       \       echo \"Hello\" > subdir/nested/file1.txt\n        echo \"World\" > subdir/file2.txt\n
       \   >>>\n    output {\n        Array[File] matched_files_top = glob(\"subdir/*.txt\")\n
-      \       Array[File] matched_files_nested = glob(\"subdir/**/*.txt\")\n    }\n}\n\r\n--84bb939287e19a00bf2e1285c13e1739\r\nContent-Disposition:
+      \       Array[File] matched_files_nested = glob(\"subdir/**/*.txt\")\n    }\n}\n\r\n--070cd2de11cfcd31ea907b75a095adbc\r\nContent-Disposition:
       form-data; name=\"workflowOptions\"; filename=\"options.json\"\r\nContent-Type:
       application/json\r\n\r\n{\n    \"workflow_failure_mode\": \"ContinueWhilePossible\",\n
-      \   \"write_to_cache\": false,\n    \"read_from_cache\": false\n}\n\r\n--84bb939287e19a00bf2e1285c13e1739--\r\n"
+      \   \"write_to_cache\": false,\n    \"read_from_cache\": false\n}\n\r\n--070cd2de11cfcd31ea907b75a095adbc--\r\n"
     headers:
       accept:
       - '*/*'
@@ -21,16 +21,16 @@ interactions:
       content-length:
       - '999'
       content-type:
-      - multipart/form-data; boundary=84bb939287e19a00bf2e1285c13e1739
+      - multipart/form-data; boundary=070cd2de11cfcd31ea907b75a095adbc
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: POST
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1
   response:
     body:
-      string: '{"id":"67f31b85-bdbd-4686-a030-449480328331","status":"Submitted"}'
+      string: '{"id":"6759a72e-a476-4b8a-993e-ade63649fcf4","status":"Submitted"}'
     headers:
       connection:
       - keep-alive
@@ -39,9 +39,10 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:32:22 GMT
+      - Sun, 27 Dec 2026 03:26:30 GMT
       server:
       - nginx/1.25.3
+    http_version: HTTP/1.1
     status:
       code: 201
       message: Created
@@ -55,15 +56,15 @@ interactions:
       connection:
       - keep-alive
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: GET
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1/67f31b85-bdbd-4686-a030-449480328331/outputs
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1/6759a72e-a476-4b8a-993e-ade63649fcf4/outputs
   response:
     body:
       string: "{\n  \"status\": \"fail\",\n  \"message\": \"Unrecognized workflow
-        ID: 67f31b85-bdbd-4686-a030-449480328331\"\n}"
+        ID: 6759a72e-a476-4b8a-993e-ade63649fcf4\"\n}"
     headers:
       connection:
       - keep-alive
@@ -72,9 +73,10 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:32:22 GMT
+      - Sun, 27 Dec 2026 03:26:30 GMT
       server:
       - nginx/1.25.3
+    http_version: HTTP/1.1
     status:
       code: 404
       message: Not Found
@@ -88,14 +90,14 @@ interactions:
       connection:
       - keep-alive
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: GET
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1/67f31b85-bdbd-4686-a030-449480328331/outputs
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1/6759a72e-a476-4b8a-993e-ade63649fcf4/outputs
   response:
     body:
-      string: '{"outputs":{},"id":"67f31b85-bdbd-4686-a030-449480328331"}'
+      string: '{"outputs":{},"id":"6759a72e-a476-4b8a-993e-ade63649fcf4"}'
     headers:
       connection:
       - keep-alive
@@ -104,9 +106,10 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:32:26 GMT
+      - Sun, 27 Dec 2026 03:26:34 GMT
       server:
       - nginx/1.25.3
+    http_version: HTTP/1.1
     status:
       code: 200
       message: OK

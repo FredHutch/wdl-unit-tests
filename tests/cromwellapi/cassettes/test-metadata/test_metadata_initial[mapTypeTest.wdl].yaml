@@ -1,6 +1,6 @@
 interactions:
 - request:
-    body: "--3c9ea6e9fbe8613493a81173e716b301\r\nContent-Disposition: form-data; name=\"workflowSource\";
+    body: "--5a87372e3720fc5fda8a9bec589594f7\r\nContent-Disposition: form-data; name=\"workflowSource\";
       filename=\"mapTypeTest.wdl\"\r\nContent-Type: application/octet-stream\r\n\r\nversion
       1.0\n\nworkflow enhanced_map_test {\n    input {\n        # Original inputs\n
       \       Array[String] samples\n        Map[String, String] sample_metadata\n
@@ -44,7 +44,7 @@ interactions:
       'w') as f:\n            for sample, message in result.items():\n                f.write(f\"{sample}\\t{message}\\n\")\n
       \       CODE\n    >>>\n\n    output {\n        Map[String, String] output_map
       = read_map('output.txt')\n    }\n\n    runtime {\n        docker: \"python:3.8-slim\"\n
-      \   }\n}\r\n--3c9ea6e9fbe8613493a81173e716b301\r\nContent-Disposition: form-data;
+      \   }\n}\r\n--5a87372e3720fc5fda8a9bec589594f7\r\nContent-Disposition: form-data;
       name=\"workflowInputs\"; filename=\"inputs.json\"\r\nContent-Type: application/json\r\n\r\n{\n
       \   \"enhanced_map_test.samples\": [\"sample1\", \"sample2\", \"sample3\"],\n
       \   \"enhanced_map_test.sample_metadata\": {\n        \"sample1\": \"normal\",\n
@@ -54,10 +54,10 @@ interactions:
       {\n            \"sample1\": \"normal\",\n            \"sample2\": \"tumor\"\n
       \       },\n        \"patient2\": {\n            \"sample3\": \"normal\",\n
       \           \"sample4\": \"tumor\"\n        }\n    },\n    \"enhanced_map_test.patient_ids\":
-      [\"patient1\", \"patient2\"]\n}\r\n--3c9ea6e9fbe8613493a81173e716b301\r\nContent-Disposition:
+      [\"patient1\", \"patient2\"]\n}\r\n--5a87372e3720fc5fda8a9bec589594f7\r\nContent-Disposition:
       form-data; name=\"workflowOptions\"; filename=\"options.json\"\r\nContent-Type:
       application/json\r\n\r\n{\n    \"workflow_failure_mode\": \"ContinueWhilePossible\",\n
-      \   \"write_to_cache\": false,\n    \"read_from_cache\": false\n}\n\r\n--3c9ea6e9fbe8613493a81173e716b301--\r\n"
+      \   \"write_to_cache\": false,\n    \"read_from_cache\": false\n}\n\r\n--5a87372e3720fc5fda8a9bec589594f7--\r\n"
     headers:
       accept:
       - '*/*'
@@ -68,16 +68,16 @@ interactions:
       content-length:
       - '4653'
       content-type:
-      - multipart/form-data; boundary=3c9ea6e9fbe8613493a81173e716b301
+      - multipart/form-data; boundary=5a87372e3720fc5fda8a9bec589594f7
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: POST
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1
   response:
     body:
-      string: '{"id":"55a4be48-8471-4ae7-a1e5-2605c2030361","status":"Submitted"}'
+      string: '{"id":"9c9ac76d-4f7e-40ea-a1e5-de4c5a17db69","status":"Submitted"}'
     headers:
       connection:
       - keep-alive
@@ -86,9 +86,10 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:19:20 GMT
+      - Sun, 27 Dec 2026 03:15:17 GMT
       server:
       - nginx/1.25.3
+    http_version: HTTP/1.1
     status:
       code: 201
       message: Created
@@ -102,15 +103,15 @@ interactions:
       connection:
       - keep-alive
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: GET
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1/55a4be48-8471-4ae7-a1e5-2605c2030361/metadata?expandSubWorkflows=false&excludeKey=calls
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1/9c9ac76d-4f7e-40ea-a1e5-de4c5a17db69/metadata?expandSubWorkflows=false&excludeKey=calls
   response:
     body:
       string: "{\n  \"status\": \"fail\",\n  \"message\": \"Unrecognized workflow
-        ID: 55a4be48-8471-4ae7-a1e5-2605c2030361\"\n}"
+        ID: 9c9ac76d-4f7e-40ea-a1e5-de4c5a17db69\"\n}"
     headers:
       connection:
       - keep-alive
@@ -119,11 +120,12 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:19:20 GMT
+      - Sun, 27 Dec 2026 03:15:17 GMT
       server:
       - nginx/1.25.3
       transfer-encoding:
       - chunked
+    http_version: HTTP/1.1
     status:
       code: 404
       message: Not Found
@@ -137,11 +139,47 @@ interactions:
       connection:
       - keep-alive
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: GET
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1/55a4be48-8471-4ae7-a1e5-2605c2030361/metadata?expandSubWorkflows=false&excludeKey=calls
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1/9c9ac76d-4f7e-40ea-a1e5-de4c5a17db69/metadata?expandSubWorkflows=false&excludeKey=calls
+  response:
+    body:
+      string: "{\n  \"status\": \"fail\",\n  \"message\": \"Unrecognized workflow
+        ID: 9c9ac76d-4f7e-40ea-a1e5-de4c5a17db69\"\n}"
+    headers:
+      connection:
+      - keep-alive
+      content-length:
+      - '101'
+      content-type:
+      - application/json
+      date:
+      - Sun, 27 Dec 2026 03:15:21 GMT
+      server:
+      - nginx/1.25.3
+      transfer-encoding:
+      - chunked
+    http_version: HTTP/1.1
+    status:
+      code: 404
+      message: Not Found
+- request:
+    body: ''
+    headers:
+      accept:
+      - '*/*'
+      accept-encoding:
+      - gzip, deflate
+      connection:
+      - keep-alive
+      host:
+      - gizmoj2.fhcrc.org:37913
+      user-agent:
+      - python-httpx/0.29.0
+    method: GET
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1/9c9ac76d-4f7e-40ea-a1e5-de4c5a17db69/metadata?expandSubWorkflows=false&excludeKey=calls
   response:
     body:
       string: '{"submittedFiles":{"workflow":"version 1.0\n\nworkflow enhanced_map_test
@@ -187,7 +225,7 @@ interactions:
         {\n        Map[String, String] output_map = read_map(''output.txt'')\n    }\n\n    runtime
         {\n        docker: \"python:3.8-slim\"\n    }\n}","root":"","options":"{\n  \"read_from_cache\":
         false,\n  \"workflow_failure_mode\": \"ContinueWhilePossible\",\n  \"write_to_cache\":
-        false\n}","inputs":"{\"enhanced_map_test.nested_map\":{\"patient1\":{\"sample1\":\"normal\",\"sample2\":\"tumor\"},\"patient2\":{\"sample3\":\"normal\",\"sample4\":\"tumor\"}},\"enhanced_map_test.patient_ids\":[\"patient1\",\"patient2\"],\"enhanced_map_test.read_lengths\":{\"sample1\":100,\"sample2\":150,\"sample3\":100},\"enhanced_map_test.sample_metadata\":{\"sample1\":\"normal\",\"sample2\":\"tumor\",\"sample3\":\"normal\"},\"enhanced_map_test.samples\":[\"sample1\",\"sample2\",\"sample3\"]}","workflowUrl":"","labels":"{}"},"calls":{},"outputs":{},"status":"Submitted","id":"55a4be48-8471-4ae7-a1e5-2605c2030361","inputs":{},"labels":{"cromwell-workflow-id":"cromwell-55a4be48-8471-4ae7-a1e5-2605c2030361"},"submission":"2026-12-13T03:19:20.293Z"}'
+        false\n}","inputs":"{\"enhanced_map_test.nested_map\":{\"patient1\":{\"sample1\":\"normal\",\"sample2\":\"tumor\"},\"patient2\":{\"sample3\":\"normal\",\"sample4\":\"tumor\"}},\"enhanced_map_test.patient_ids\":[\"patient1\",\"patient2\"],\"enhanced_map_test.read_lengths\":{\"sample1\":100,\"sample2\":150,\"sample3\":100},\"enhanced_map_test.sample_metadata\":{\"sample1\":\"normal\",\"sample2\":\"tumor\",\"sample3\":\"normal\"},\"enhanced_map_test.samples\":[\"sample1\",\"sample2\",\"sample3\"]}","workflowUrl":"","labels":"{}"},"calls":{},"outputs":{},"status":"Submitted","id":"9c9ac76d-4f7e-40ea-a1e5-de4c5a17db69","inputs":{},"labels":{"cromwell-workflow-id":"cromwell-9c9ac76d-4f7e-40ea-a1e5-de4c5a17db69"},"submission":"2026-12-27T03:15:17.743Z"}'
     headers:
       connection:
       - keep-alive
@@ -196,11 +234,12 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:19:24 GMT
+      - Sun, 27 Dec 2026 03:15:25 GMT
       server:
       - nginx/1.25.3
       transfer-encoding:
       - chunked
+    http_version: HTTP/1.1
     status:
       code: 200
       message: OK

@@ -1,6 +1,6 @@
 interactions:
 - request:
-    body: "--2b96c5655a666ebda150507ec1df20fd\r\nContent-Disposition: form-data; name=\"workflowSource\";
+    body: "--cef8dc01a920de706d97fa08cc271e4a\r\nContent-Disposition: form-data; name=\"workflowSource\";
       filename=\"basicTaskExecution.wdl\"\r\nContent-Type: application/octet-stream\r\n\r\nversion
       1.0\n\n# The basicTaskTest workflow calls a task named simpleTask, which takes
       a string input and writes it to a file called output.txt. It demonstrates a
@@ -11,10 +11,10 @@ interactions:
       \     message = text\n  }\n}\n\ntask simpleTask {\n  input {\n    String message\n
       \ }\n\n  command <<<\n    echo \"${message}\" > output.txt\n    >>>\n\n  output
       {\n    File outputFile = \"output.txt\"\n  }\n\n  runtime {\n    docker: \"ubuntu:20.04\"\n
-      \ }\n}\n\r\n--2b96c5655a666ebda150507ec1df20fd\r\nContent-Disposition: form-data;
+      \ }\n}\n\r\n--cef8dc01a920de706d97fa08cc271e4a\r\nContent-Disposition: form-data;
       name=\"workflowOptions\"; filename=\"options.json\"\r\nContent-Type: application/json\r\n\r\n{\n
       \   \"workflow_failure_mode\": \"ContinueWhilePossible\",\n    \"write_to_cache\":
-      false,\n    \"read_from_cache\": false\n}\n\r\n--2b96c5655a666ebda150507ec1df20fd--\r\n"
+      false,\n    \"read_from_cache\": false\n}\n\r\n--cef8dc01a920de706d97fa08cc271e4a--\r\n"
     headers:
       accept:
       - '*/*'
@@ -25,16 +25,16 @@ interactions:
       content-length:
       - '1183'
       content-type:
-      - multipart/form-data; boundary=2b96c5655a666ebda150507ec1df20fd
+      - multipart/form-data; boundary=cef8dc01a920de706d97fa08cc271e4a
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: POST
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1
   response:
     body:
-      string: '{"id":"68fa3963-95a9-4af9-9988-6ce68b07e02d","status":"Submitted"}'
+      string: '{"id":"7437c422-5e8c-4b9c-ab3d-a426f0505017","status":"Submitted"}'
     headers:
       connection:
       - keep-alive
@@ -43,9 +43,10 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:33:23 GMT
+      - Sun, 27 Dec 2026 03:27:35 GMT
       server:
       - nginx/1.25.3
+    http_version: HTTP/1.1
     status:
       code: 201
       message: Created
@@ -59,15 +60,15 @@ interactions:
       connection:
       - keep-alive
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: GET
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1/68fa3963-95a9-4af9-9988-6ce68b07e02d/metadata?includeKey=status&includeKey=failures&includeKey=jobId
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1/7437c422-5e8c-4b9c-ab3d-a426f0505017/metadata?includeKey=status&includeKey=failures&includeKey=jobId
   response:
     body:
       string: "{\n  \"status\": \"fail\",\n  \"message\": \"Unrecognized workflow
-        ID: 68fa3963-95a9-4af9-9988-6ce68b07e02d\"\n}"
+        ID: 7437c422-5e8c-4b9c-ab3d-a426f0505017\"\n}"
     headers:
       connection:
       - keep-alive
@@ -76,11 +77,12 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:33:23 GMT
+      - Sun, 27 Dec 2026 03:27:35 GMT
       server:
       - nginx/1.25.3
       transfer-encoding:
       - chunked
+    http_version: HTTP/1.1
     status:
       code: 404
       message: Not Found
@@ -94,49 +96,14 @@ interactions:
       connection:
       - keep-alive
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: GET
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1/68fa3963-95a9-4af9-9988-6ce68b07e02d/metadata?includeKey=status&includeKey=failures&includeKey=jobId
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1/7437c422-5e8c-4b9c-ab3d-a426f0505017/metadata?includeKey=status&includeKey=failures&includeKey=jobId
   response:
     body:
-      string: "{\n  \"status\": \"fail\",\n  \"message\": \"Unrecognized workflow
-        ID: 68fa3963-95a9-4af9-9988-6ce68b07e02d\"\n}"
-    headers:
-      connection:
-      - keep-alive
-      content-length:
-      - '101'
-      content-type:
-      - application/json
-      date:
-      - Sun, 13 Dec 2026 03:33:27 GMT
-      server:
-      - nginx/1.25.3
-      transfer-encoding:
-      - chunked
-    status:
-      code: 404
-      message: Not Found
-- request:
-    body: ''
-    headers:
-      accept:
-      - '*/*'
-      accept-encoding:
-      - gzip, deflate
-      connection:
-      - keep-alive
-      host:
-      - gizmoj9.fhcrc.org:41669
-      user-agent:
-      - python-httpx/0.29.0
-    method: GET
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1/68fa3963-95a9-4af9-9988-6ce68b07e02d/metadata?includeKey=status&includeKey=failures&includeKey=jobId
-  response:
-    body:
-      string: '{"status":"Submitted","calls":{},"id":"68fa3963-95a9-4af9-9988-6ce68b07e02d"}'
+      string: '{"status":"Submitted","calls":{},"id":"7437c422-5e8c-4b9c-ab3d-a426f0505017"}'
     headers:
       connection:
       - keep-alive
@@ -145,11 +112,12 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:33:31 GMT
+      - Sun, 27 Dec 2026 03:27:39 GMT
       server:
       - nginx/1.25.3
       transfer-encoding:
       - chunked
+    http_version: HTTP/1.1
     status:
       code: 200
       message: OK
