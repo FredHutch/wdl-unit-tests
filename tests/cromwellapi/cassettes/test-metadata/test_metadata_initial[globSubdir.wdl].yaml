@@ -1,16 +1,16 @@
 interactions:
 - request:
-    body: "--c93c3492611f13b0339882b8fcd7b58d\r\nContent-Disposition: form-data; name=\"workflowSource\";
+    body: "--8800f3e0e519228a3c0c87a724577d91\r\nContent-Disposition: form-data; name=\"workflowSource\";
       filename=\"globSubdir.wdl\"\r\nContent-Type: application/octet-stream\r\n\r\nversion
       1.0\nworkflow globSubdir {\n    call create_nested_files\n    output {\n        Array[File]
       matched_files = flatten([create_nested_files.matched_files_top, create_nested_files.matched_files_nested])\n
       \   }\n}\n\ntask create_nested_files {\n    command <<<\n        mkdir -p subdir/nested\n
       \       echo \"Hello\" > subdir/nested/file1.txt\n        echo \"World\" > subdir/file2.txt\n
       \   >>>\n    output {\n        Array[File] matched_files_top = glob(\"subdir/*.txt\")\n
-      \       Array[File] matched_files_nested = glob(\"subdir/**/*.txt\")\n    }\n}\n\r\n--c93c3492611f13b0339882b8fcd7b58d\r\nContent-Disposition:
+      \       Array[File] matched_files_nested = glob(\"subdir/**/*.txt\")\n    }\n}\n\r\n--8800f3e0e519228a3c0c87a724577d91\r\nContent-Disposition:
       form-data; name=\"workflowOptions\"; filename=\"options.json\"\r\nContent-Type:
       application/json\r\n\r\n{\n    \"workflow_failure_mode\": \"ContinueWhilePossible\",\n
-      \   \"write_to_cache\": false,\n    \"read_from_cache\": false\n}\n\r\n--c93c3492611f13b0339882b8fcd7b58d--\r\n"
+      \   \"write_to_cache\": false,\n    \"read_from_cache\": false\n}\n\r\n--8800f3e0e519228a3c0c87a724577d91--\r\n"
     headers:
       accept:
       - '*/*'
@@ -21,16 +21,16 @@ interactions:
       content-length:
       - '999'
       content-type:
-      - multipart/form-data; boundary=c93c3492611f13b0339882b8fcd7b58d
+      - multipart/form-data; boundary=8800f3e0e519228a3c0c87a724577d91
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: POST
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1
   response:
     body:
-      string: '{"id":"5c49bca2-0939-4cea-ab64-6d65a18ee2da","status":"Submitted"}'
+      string: '{"id":"9fe40540-ff4a-49c5-b9ca-32e77809908b","status":"Submitted"}'
     headers:
       connection:
       - keep-alive
@@ -39,9 +39,10 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:19:16 GMT
+      - Sun, 27 Dec 2026 03:15:14 GMT
       server:
       - nginx/1.25.3
+    http_version: HTTP/1.1
     status:
       code: 201
       message: Created
@@ -55,15 +56,15 @@ interactions:
       connection:
       - keep-alive
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: GET
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1/5c49bca2-0939-4cea-ab64-6d65a18ee2da/metadata?expandSubWorkflows=false&excludeKey=calls
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1/9fe40540-ff4a-49c5-b9ca-32e77809908b/metadata?expandSubWorkflows=false&excludeKey=calls
   response:
     body:
       string: "{\n  \"status\": \"fail\",\n  \"message\": \"Unrecognized workflow
-        ID: 5c49bca2-0939-4cea-ab64-6d65a18ee2da\"\n}"
+        ID: 9fe40540-ff4a-49c5-b9ca-32e77809908b\"\n}"
     headers:
       connection:
       - keep-alive
@@ -72,11 +73,12 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:19:16 GMT
+      - Sun, 27 Dec 2026 03:15:14 GMT
       server:
       - nginx/1.25.3
       transfer-encoding:
       - chunked
+    http_version: HTTP/1.1
     status:
       code: 404
       message: Not Found
@@ -90,11 +92,11 @@ interactions:
       connection:
       - keep-alive
       host:
-      - gizmoj9.fhcrc.org:41669
+      - gizmoj2.fhcrc.org:37913
       user-agent:
       - python-httpx/0.29.0
     method: GET
-    uri: https://gizmoj9.fhcrc.org:41669/api/workflows/v1/5c49bca2-0939-4cea-ab64-6d65a18ee2da/metadata?expandSubWorkflows=false&excludeKey=calls
+    uri: https://gizmoj2.fhcrc.org:37913/api/workflows/v1/9fe40540-ff4a-49c5-b9ca-32e77809908b/metadata?expandSubWorkflows=false&excludeKey=calls
   response:
     body:
       string: '{"submittedFiles":{"workflow":"version 1.0\nworkflow globSubdir {\n    call
@@ -105,7 +107,7 @@ interactions:
         {\n        Array[File] matched_files_top = glob(\"subdir/*.txt\")\n        Array[File]
         matched_files_nested = glob(\"subdir/**/*.txt\")\n    }\n}\n","root":"","options":"{\n  \"read_from_cache\":
         false,\n  \"workflow_failure_mode\": \"ContinueWhilePossible\",\n  \"write_to_cache\":
-        false\n}","inputs":"{}","workflowUrl":"","labels":"{}"},"calls":{},"outputs":{},"status":"Submitted","id":"5c49bca2-0939-4cea-ab64-6d65a18ee2da","inputs":{},"labels":{"cromwell-workflow-id":"cromwell-5c49bca2-0939-4cea-ab64-6d65a18ee2da"},"submission":"2026-12-13T03:19:16.480Z"}'
+        false\n}","inputs":"{}","workflowUrl":"","labels":"{}"},"calls":{},"outputs":{},"status":"Submitted","id":"9fe40540-ff4a-49c5-b9ca-32e77809908b","inputs":{},"labels":{"cromwell-workflow-id":"cromwell-9fe40540-ff4a-49c5-b9ca-32e77809908b"},"submission":"2026-12-27T03:15:14.301Z"}'
     headers:
       connection:
       - keep-alive
@@ -114,11 +116,12 @@ interactions:
       content-type:
       - application/json
       date:
-      - Sun, 13 Dec 2026 03:19:20 GMT
+      - Sun, 27 Dec 2026 03:15:18 GMT
       server:
       - nginx/1.25.3
       transfer-encoding:
       - chunked
+    http_version: HTTP/1.1
     status:
       code: 200
       message: OK
